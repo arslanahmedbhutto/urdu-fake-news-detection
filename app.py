@@ -9,6 +9,8 @@ import streamlit as st
 
 from src.urdu_text import CORPUS_DIR, MODEL_PATH, download_corpus, normalize
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).parent
 RESULTS = json.loads((ROOT / "results" / "summary.json").read_text())
 
